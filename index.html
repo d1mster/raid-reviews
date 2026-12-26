@@ -91,12 +91,18 @@ iframe { flex: 1; width: 100%; border: 0; display: block; }
 // One entry per raid night. To add a raid: publish its page as another file of this artifact and add an entry here.
 // id is the #hash (letters, digits, hyphens); date is ISO.
 const RAIDS = [
+  { id: 'hyjal-1226', file: 'hyjal-1226.html', date: '2026-12-26', raid: 'Hyjal Summit', size: 20, kills: 10, bosses: 11,
+    wipe: 'Совет Шипов — 12 попыток, лучшая 3.7%', avg: 44,
+    problem: 'Совет Шипов идёт слишком долго: треть урона уходит в Древней, а окно с оглушённым Бейлином не используется.' },
+  { id: 'barrow-1224', file: 'barrow-1224.html', date: '2026-12-24', raid: 'Barrow Deeps', size: 10, kills: 7, bosses: 8,
+    wipe: 'Соня Священная Тьма — 2 вайпа, лучший 20%', avg: 46,
+    problem: 'На Мучениях сайаадов медленно освобождают подчинённых, а тотем неистовства ветра действует только в части боёв.' },
   { id: 'hyjal', file: 'hyjal.html', date: '2026-12-21', raid: 'Hyjal Summit', size: 20, kills: 7, bosses: 8,
     wipe: 'Жрица Затмения — 4 вайпа, лучший 33%', avg: 48,
-    problem: 'Ближний бой ловит «Лунный поток» на Жрице; на Древе Гниения болезнь «Микоз» снимают двое из семи, кто это умеет.' },
+    problem: 'Ближний бой ловит «Лунный поток» на Жрице; на Древе Гниения болезнь «Микоз» снимают двое из семи, кто это умеет. Парсы лекарей в этом разборе ошибочно взяты по урону, а не по лечению.' },
   { id: 'barrow', file: 'barrow.html', date: '2026-12-19', raid: 'Barrow Deeps', size: 10, kills: 7, bosses: 8,
     wipe: 'Соня Священная Тьма — 7 вайпов, лучшие 21–22%', avg: 41,
-    problem: 'Рейду не хватает урона: на боссах нет «Раскола брони», «Боевой крик» включается к середине боя, расходники неполные.' },
+    problem: 'Рейду не хватает урона: на боссах нет «Раскола брони», «Боевой крик» включается к середине боя, расходники неполные. Парсы лекарей в этом разборе ошибочно взяты по урону, а не по лечению.' },
 ].sort((a, b) => b.date.localeCompare(a.date));
 
 const $ = id => document.getElementById(id);
